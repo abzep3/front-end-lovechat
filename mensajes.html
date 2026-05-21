@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LoveChat - Mensajes</title>
+    <link rel="preload" href="css/normalize.css" as="style">
+    <link rel="stylesheet" href="css/normalize.css">
+    <link rel="preload" href="css/styles.css" as="style">
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <h1 class="titulo">LoveChat</h1>
+    </header>
+
+    <div class="nav-bg">
+        <nav class="navegacion-principal contenedor">
+            <a href="index.html">Inicio</a>
+            <a href="buscar.html">Buscar Pareja</a>
+            <a href="mensajes.html" class="activo">Mensajes</a>
+            <a href="perfil.html">Perfil</a>
+        </nav>
+    </div>
+
+    <main class="contenedor sombra mensajes">
+        <h2>Chats</h2>
+
+        <div class="chat-layout">
+            <!-- Lista de conversaciones -->
+            <aside class="lista-conversaciones">
+                <ul>
+                    <li class="conversacion activa">
+                        <img src="img/ana.png" alt="Ana">
+                        <div>
+                            <h3>Ana</h3>
+                            <p>Último mensaje: ¡Hola!</p>
+                        </div>
+                    </li>
+                    <li class="conversacion">
+                        <img src="img/carlos.png" alt="Carlos">
+                        <div>
+                            <h3>Carlos</h3>
+                            <p>Último mensaje: ¿Cómo estás?</p>
+                        </div>
+                    </li>
+                    <li class="conversacion">
+                        <img src="img/lucia.png" alt="Lucía">
+                        <div>
+                            <h3>Lucía</h3>
+                            <p>Último mensaje: Vamos al cine</p>
+                        </div>
+                    </li>
+                </ul>
+            </aside>
+
+            <!-- Ventana de chat -->
+            <section class="ventana-chat">
+                <div class="mensajes-chat">
+                    <div class="mensaje recibido">
+                        <p>¡Hola! ¿Cómo estás?</p>
+                        <span class="hora">12:30</span>
+                    </div>
+                    <div class="mensaje enviado">
+                        <p>Muy bien, ¿y tú?</p>
+                        <span class="hora">12:32</span>
+                    </div>
+                    <div class="mensaje recibido">
+                        <p>Genial, ¿quieres salir este fin de semana?</p>
+                        <span class="hora">12:35</span>
+                    </div>
+                </div>
+
+                <!-- Caja de texto -->
+                <form class="form-chat">
+                    <input type="text" placeholder="Escribe un mensaje..." class="input-text">
+                    <button type="submit" class="boton">Enviar</button>
+                </form>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 LoveChat. Conecta, conversa y encuentra tu match.</p>
+    </footer>
+</body>
+
+</html>

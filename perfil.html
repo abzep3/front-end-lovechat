@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LoveChat - Perfil</title>
+    <link rel="preload" href="css/normalize.css" as="style">
+    <link rel="stylesheet" href="css/normalize.css">
+    <link rel="preload" href="css/styles.css" as="style">
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <h1 class="titulo">LoveChat</h1>
+    </header>
+
+    <div class="nav-bg">
+        <nav class="navegacion-principal contenedor">
+            <a href="index.html">Inicio</a>
+            <a href="buscar.html">Buscar Pareja</a>
+            <a href="mensajes.html">Mensajes</a>
+            <a href="perfil.html" class="activo">Perfil</a>
+        </nav>
+    </div>
+
+    <main class="contenedor sombra">
+        <h2>Mi Perfil</h2>
+
+        <!-- Foto y datos básicos -->
+        <section class="info-perfil">
+            <img src="img/carlos.png" alt="Foto de perfil" class="foto-perfil">
+            <div class="datos">
+                <h3>Nombre: Juan Pérez</h3>
+                <p>Edad: 28</p>
+                <p>Ubicación: Ciudad de México</p>
+                <p>Intereses: Música, cine, viajes</p>
+            </div>
+        </section>
+
+        <!-- Formulario para editar perfil -->
+        <section class="editar-perfil">
+            <h2>Editar Información</h2>
+            <form class="formulario">
+                <fieldset>
+                    <legend>Actualiza tus datos</legend>
+
+                    <div class="contenedor-campos">
+                        <div class="campo">
+                            <label>Nombre</label>
+                            <input class="input-text" type="text" value="Juan Pérez">
+                        </div>
+
+                        <div class="campo">
+                            <label>Edad</label>
+                            <input class="input-text" type="number" value="28">
+                        </div>
+
+                        <div class="campo">
+                            <label>Ubicación</label>
+                            <input class="input-text" type="text" value="Ciudad de México">
+                        </div>
+
+                        <div class="campo">
+                            <label>Intereses</label>
+                            <input class="input-text" type="text" value="Música, cine, viajes">
+                        </div>
+
+                        <div class="campo">
+                            <label>Descripción</label>
+                            <textarea class="input-text" rows="4">Soy una persona alegre que disfruta conocer gente nueva.</textarea>
+                        </div>
+                    </div>
+
+                    <div class="alinear-derecha flex">
+                        <input class="boton w-sm-100" type="submit" value="Guardar Cambios">
+                    </div>
+                </fieldset>
+            </form>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 LoveChat. Conecta, conversa y encuentra tu match.</p>
+    </footer>
+</body>
+
+</html>

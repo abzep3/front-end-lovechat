@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LoveChat - Buscar Pareja</title>
+    <link rel="preload" href="css/normalize.css" as="style">
+    <link rel="stylesheet" href="css/normalize.css">
+    <link rel="preload" href="css/styles.css" as="style">
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <h1 class="titulo">LoveChat</h1>
+    </header>
+
+    <div class="nav-bg">
+        <nav class="navegacion-principal contenedor">
+            <a href="index.html">Inicio</a>
+            <a href="buscar.html" class="activo">Buscar Pareja</a>
+            <a href="mensajes.html">Mensajes</a>
+            <a href="perfil.html">Perfil</a>
+        </nav>
+    </div>
+
+    <section class="hero">
+        <div class="contenido-hero">
+            <h2>Explora perfiles <span>y encuentra tu match</span></h2>
+            <p>Filtra por edad, intereses y ubicación para descubrir personas compatibles.</p>
+        </div>
+    </section>
+
+    <main class="contenedor sombra">
+        <h2>Buscador de Parejas</h2>
+
+        <!-- Formulario de filtros -->
+        <form class="formulario">
+            <fieldset>
+                <legend>Filtra tu búsqueda</legend>
+
+                <div class="contenedor-campos">
+                    <div class="campo">
+                        <label>Edad mínima</label>
+                        <input class="input-text" type="number" placeholder="18">
+                    </div>
+
+                    <div class="campo">
+                        <label>Edad máxima</label>
+                        <input class="input-text" type="number" placeholder="40">
+                    </div>
+
+                    <div class="campo">
+                        <label>Ubicación</label>
+                        <input class="input-text" type="text" placeholder="Ciudad o Estado">
+                    </div>
+
+                    <div class="campo">
+                        <label>Intereses</label>
+                        <input class="input-text" type="text" placeholder="Ej. música, cine, deportes">
+                    </div>
+                </div>
+
+                <div class="alinear-derecha flex">
+                    <input class="boton w-sm-100" type="submit" value="Buscar">
+                </div>
+            </fieldset>
+        </form>
+
+        <!-- Resultados de perfiles -->
+        <section class="resultados">
+            <h2>Perfiles sugeridos</h2>
+
+            <div class="grid-perfiles">
+                <article class="perfil">
+                    <h3>Ana, 25</h3>
+                    <img src="img/ana.png" alt="Perfil 1">
+                    <p>Le encanta la música y viajar. Busca alguien divertido y espontáneo.</p>
+                    <a href="#" class="boton">Ver Perfil</a>
+                </article>
+
+                <article class="perfil">
+                    <h3>Carlos, 30</h3>
+                    <img src="img/carlos.png" alt="Perfil 2">
+                    <p>Aficionado al cine y la cocina. Busca una relación seria.</p>
+                    <a href="#" class="boton">Ver Perfil</a>
+                </article>
+
+                <article class="perfil">
+                    <h3>Lucía, 28</h3>
+                    <img src="img/lucia.png" alt="Perfil 3">
+                    <p>Amante del deporte y la naturaleza. Busca alguien con energía positiva.</p>
+                    <a href="#" class="boton">Ver Perfil</a>
+                </article>
+
+                <article class="perfil">
+                    <h3>Javier, 30</h3>
+                    <img src="img/javier.png" alt="Perfil 4">
+                    <p>Apasionado de la música y los viajes. Listo para una nueva aventura.</p>
+                    <a href="#" class="boton">Ver Perfil</a>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 LoveChat. Conecta, conversa y encuentra tu match.</p>
+    </footer>
+</body>
+
+</html>
